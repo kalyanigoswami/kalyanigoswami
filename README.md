@@ -84,9 +84,9 @@
 
 
 <!-- ───────────── 04 · MY TOOLKIT ─────────────
-     Languages, frameworks, databases & cloud, AI APIs and dev tools (logos bob in a wave). -->
+     Languages, frameworks, databases & cloud, AI APIs, dev and design tools (logos bob in a wave). -->
 <p align="center">
-  <img src="./assets/images/sections/06-toolkit.svg" width="100%" alt="04 My toolkit: Kotlin, Dart, Python, Flutter, ReactJS, Three.js, Babylon.js, JavaScript, HTML5, CSS3, Tailwind CSS, Sass, Firebase, MongoDB, Redis, AWS, Google Cloud, OpenAI API, Gemini API, Git, GitHub, Docker, Bitbucket">
+  <img src="./assets/images/sections/06-toolkit.svg" width="100%" alt="04 My toolkit: Kotlin, Dart, Python, Flutter, ReactJS, Three.js, Babylon.js, JavaScript, HTML5, CSS3, Tailwind CSS, Sass, Firebase, MongoDB, Redis, AWS, Google Cloud, OpenAI API, Gemini API, Git, GitHub, Docker, Bitbucket, Figma, Canva">
 </p>
 
 <br>
